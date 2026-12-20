@@ -7,7 +7,8 @@ made as a client mod for [LeviLamina](https://github.com/LiteLDev/LeviLamina) an
 [LeviLauncher](https://github.com/LiteLDev/LeviLauncher).
 
 Hold **Shift** and **right-click** a mob with an empty hand. A hand appears above its head and pats it, the mob
-squishes down a little, turns its head to you and answers: cats purr, dogs pant. Hold the button to keep patting.
+squishes down a little, turns its head to you and answers: cats purr, dogs pant. Click faster to pat faster, or hold
+the button to keep patting.
 
 **[Download the latest release](https://github.com/fruit-jazz/PatPat-Bedrock/releases/latest)**
 

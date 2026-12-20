@@ -19,6 +19,9 @@ namespace patpat {
 
 // Ticks between two pats while the pat combination is held.
 inline constexpr int kPatCooldownTicks = 4;
+// Ticks between two pats by separate clicks: clicking faster than holding pats faster, and every pat starts the
+// animation over, as in the Java mod.
+inline constexpr int kClickCooldownTicks = 2;
 
 // A hand drawn as a quad above a patted actor (see Hooks.cpp).
 struct HandQuad {
@@ -107,7 +110,9 @@ private:
 
     std::atomic_bool mUseHeld{false};    // right mouse button held and swallowed by us
     std::atomic_bool mCanPat{false};     // a valid target was under the crosshair on the last tick
-    int              mCooldown{0};
+    std::atomic_int  mClicks{0};         // presses not yet turned into pats
+    int              mCooldown{0};       // ticks until holding the button pats again
+    int              mSinceLastPat{1000}; // ticks
     std::string      mLastReason;
 };
 

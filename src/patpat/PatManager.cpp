@@ -71,6 +71,7 @@ void PatManager::clear() {
     mUseHeld  = false;
     mCanPat   = false;
     mCooldown = 0;
+    mClicks   = 0;
 }
 
 Actor* PatManager::findTarget(ClientInstance& client, std::string& reason) const {
@@ -131,6 +132,9 @@ void PatManager::tick(ClientInstance& client) {
     if (mCooldown > 0) {
         --mCooldown;
     }
+    if (mSinceLastPat < 1000) {
+        ++mSinceLastPat;
+    }
 
     {
         std::scoped_lock lock(mMutex);
@@ -147,8 +151,19 @@ void PatManager::tick(ClientInstance& client) {
         mLastReason = std::move(reason);
     }
 
-    if (!mUseHeld || target == nullptr || mCooldown != 0) {
+    if (target == nullptr) {
+        mClicks = 0;
         return;
+    }
+    // A new click pats as soon as the short click cooldown allows, even if the button is already released;
+    // holding it pats on the longer hold cooldown.
+    bool clicked = mClicks > 0 && mSinceLastPat >= kClickCooldownTicks;
+    bool held    = mUseHeld && mCooldown == 0;
+    if (!clicked && !held) {
+        return;
+    }
+    if (clicked) {
+        --mClicks;
     }
     if (LocalPlayer* player = client.getLocalPlayer()) {
         pat(*target, *player, client);
@@ -162,6 +177,7 @@ bool PatManager::onUseButton(bool pressed) {
             return false;
         }
         mUseHeld = true;
+        mClicks  = std::min(mClicks + 1, 2); // at most one click waits behind the current pat
         return true;
     }
     // Swallow the release only if we swallowed the press.
@@ -184,7 +200,8 @@ std::string playerName(Actor const& target) {
 void PatManager::pat(Actor& target, LocalPlayer& player, ClientInstance& client) {
     int   count = PatPat::getInstance().getConfig().seriesEnabled ? countSeries(target) : 1;
     float speed = series::speed(count);
-    mCooldown   = std::max(1, static_cast<int>(std::lround(kPatCooldownTicks / speed)));
+    mCooldown     = std::max(1, static_cast<int>(std::lround(kPatCooldownTicks / speed)));
+    mSinceLastPat = 0;
     playPat(target, &player, client, speed);
     auto name = playerName(target);
     Stats::getInstance().count(target.getTypeName(), count, name);

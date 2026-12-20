@@ -11,7 +11,7 @@ if not has_config("vs_runtime") then
 end
 
 -- Keep in step with lip.toml; CI checks both against the release tag.
-local version = "1.1.0"
+local version = "1.1.1"
 
 target("PatPat")
     set_version(version)
