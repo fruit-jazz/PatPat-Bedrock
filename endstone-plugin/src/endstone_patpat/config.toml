@@ -1,0 +1,24 @@
+# PatPat server settings. Reload with /patpat reload.
+
+# Log every script message players send, to find out why a client isn't recognized.
+debug = false
+
+# How far a player can be from the mob they pat, in blocks.
+max_pat_distance = 8.0
+
+# Players with the PatPat mod within this distance of the patted mob see the pat.
+broadcast_distance = 64.0
+
+# Who may pat: "disabled" (everyone), "whitelist" (only the players below) or "blacklist" (everyone else).
+list_mode = "disabled"
+players = []
+
+[rate_limit]
+# Each player has a bucket of pats that refills over time, like the original PatPat server.
+enabled = false
+token_limit = 20
+token_increment = 1
+# Seconds between refills.
+token_increment_interval = 1
+# Players with this permission are not limited.
+permission_bypass = "patpat.bypass"

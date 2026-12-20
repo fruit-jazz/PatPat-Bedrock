@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "endstone-patpat"
+version = "1.0.3"
+description = "Server side of PatPat for Bedrock: shares pats between players who have the PatPat mod"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "fruit-jazz" }]
+keywords = ["endstone", "plugin", "patpat"]
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: GNU Lesser General Public License v3 (LGPLv3)",
+]
+
+[project.optional-dependencies]
+dev = ["endstone", "ruff"]
+
+[project.urls]
+Homepage = "https://github.com/fruit-jazz/PatPat-Bedrock"
+"Original mod" = "https://github.com/LopyMine/PatPat"
+
+[project.entry-points."endstone"]
+patpat = "endstone_patpat:PatPatPlugin"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/endstone_patpat"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["I", "E", "F"]

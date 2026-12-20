@@ -1,0 +1,16 @@
+{
+    "version": "1.0.1",
+    "priority": 1,
+    "animation": {
+        "texture": "textures/patpat/hand.png",
+        "duration": 350,
+        "frame": {
+            "totalFrames": 5
+        },
+        "sound": "patpat.lopi"
+    },
+    "entities": {
+        "id": "minecraft:goat",
+        "name": "Снежа"
+    }
+}

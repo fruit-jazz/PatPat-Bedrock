@@ -1,0 +1,19 @@
+{
+    "version": "1.0.0",
+    "animation": {
+        "texture": "textures/patpat/collection/mwah/hearts.png",
+        "duration": 300,
+        "sound": {
+            "id": "patpat.c.mwah.patpat_kissid"
+        },
+        "frame": {
+            "totalFrames": 8,
+            "scaleX": 1,
+            "scaleY": 1
+        }
+    },
+    "entities": [
+        "minecraft:player",
+        "minecraft:cat"
+    ]
+}

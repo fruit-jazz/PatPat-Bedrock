@@ -1,0 +1,21 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "PatPat: Piston animation",
+        "description": "Example custom animation for PatPat: zombies get patted by a piston.",
+        "uuid": "cbf69e8a-ae2e-45d1-9360-d97a4620f499",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 21, 0]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "74e3f862-bc69-48b6-8400-e304b82ba15e",
+            "version": [1, 0, 0]
+        }
+    ],
+    "metadata": {
+        "authors": ["fruit-jazz"],
+        "license": "LGPL-3.0"
+    }
+}

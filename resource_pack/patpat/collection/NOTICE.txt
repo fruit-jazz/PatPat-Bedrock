@@ -1,0 +1,47 @@
+PatPat for Bedrock: built-in animation collection
+=================================================
+
+The animations in this folder were made by the PatPat community for the Java mod PatPat
+(https://github.com/LopyMine/PatPat) and published on Modrinth. They were converted to the Bedrock
+format (paths and sound names) with tools/convert_java_animations.py; textures and sounds are unchanged.
+
+| Folder      | Pack                                  | Author        | License  |
+|-------------|---------------------------------------|---------------|----------|
+| explosion   | [PatPat] Explosion Animation          | yurndhall     | CC0-1.0  |
+| bonk        | [PatPat] Bonk Bonk Animation          | LopyMine      | CC0-1.0  |
+| metal_pipe  | [PatPat] Metal Pipe Animation         | LopyMine      | CC0-1.0  |
+| piston      | [PatPat] Piston Animation             | LopyMine      | CC0-1.0  |
+| toy_hammer  | [PatPat] Toy Hammer Animation         | LopyMine      | CC0-1.0  |
+| mwah        | [PatPat] MwahMwah                     | cheat_r       | CC0-1.0  |
+| tickle      | [PatPat] Tickle Me                    | mrlemonhog    | MIT      |
+| dripstone   | [PatPat] Dripstone Animation          | mrlemonhog    | MIT      |
+| nuke        | [PatPat] Nuke Animation               | Kolplayyy     | MIT      |
+| mace        | [PatPat] PatMace                      | CloudAnit     | MIT      |
+| loomian     | [PatPat] Loomian Ecstatic Animation   | Athylulllaby  | MIT      |
+
+Each folder's pack.json links to its Modrinth page.
+
+The packs marked MIT are distributed under the following license, with the copyright holder being the
+author listed above:
+
+MIT License
+
+Copyright (c) the authors listed above
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+The packs marked CC0-1.0 are dedicated to the public domain by their authors
+(https://creativecommons.org/publicdomain/zero/1.0/).

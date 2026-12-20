@@ -1,0 +1,23 @@
+{
+    "version": "1.0.0",
+    "animation": {
+        "texture": "textures/patpat/collection/metal_pipe/metal_pipe_animation.png",
+        "duration": 410,
+        "sound": {
+            "id": "patpat.c.metal_pipe.pipefalling",
+            "min_pitch": 0.5,
+            "max_pitch": 1.5
+        },
+        "frame": {
+            "totalFrames": 5,
+            "scaleX": 5,
+            "scaleY": 5,
+            "offsetX": -1,
+            "offsetY": -0.8,
+            "offsetZ": 0
+        }
+    },
+    "entities": [
+        "all"
+    ]
+}

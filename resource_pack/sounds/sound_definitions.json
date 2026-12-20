@@ -1,0 +1,88 @@
+{
+    "format_version": "1.20.20",
+    "sound_definitions": {
+        "patpat.pat": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/pat",
+                "sounds/patpat/pat1",
+                "sounds/patpat/pat2"
+            ]
+        },
+        "patpat.lopi": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/lopi",
+                "sounds/patpat/lopi1",
+                "sounds/patpat/lopi2",
+                "sounds/patpat/lopi3"
+            ]
+        },
+        "patpat.c.explosion.patpat_explosion_sound_id": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/collection/explosion/explosion_sound"
+            ]
+        },
+        "patpat.c.bonk.bonk_sound": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/collection/bonk/bonk"
+            ]
+        },
+        "patpat.c.metal_pipe.pipefalling": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/collection/metal_pipe/metal_pipe"
+            ]
+        },
+        "patpat.c.piston.patpat_piston_sound_id": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/collection/piston/piston_sound"
+            ]
+        },
+        "patpat.c.toy_hammer.toyhammer": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/collection/toy_hammer/toyhammer"
+            ]
+        },
+        "patpat.c.tickle.tickle_sounds": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/collection/tickle/tickle"
+            ]
+        },
+        "patpat.c.mwah.patpat_kissid": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/collection/mwah/kiss"
+            ]
+        },
+        "patpat.c.nuke.bonk_sound": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/collection/nuke/boom"
+            ]
+        },
+        "patpat.c.dripstone.dripstone_break_sound_id": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/collection/dripstone/dripstone_break"
+            ]
+        },
+        "patpat.c.mace.bonk_sound": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/collection/mace/bonk"
+            ]
+        },
+        "patpat.c.loomian.squeak_id": {
+            "category": "player",
+            "sounds": [
+                "sounds/patpat/collection/loomian/squeaky_noise"
+            ]
+        }
+    }
+}

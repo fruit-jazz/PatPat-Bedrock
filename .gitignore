@@ -1,0 +1,25 @@
+# Build output
+/bin/
+/build/
+/.xmake/
+/vsxmake*/
+compile_commands.json
+
+# Python
+__pycache__/
+*.py[cod]
+/endstone-plugin/dist/
+/endstone-plugin/build/
+*.egg-info/
+.venv/
+
+# Editors and OS
+/.vs/
+/.vscode/
+/.idea/
+/.cache/
+.DS_Store
+Thumbs.db
+
+# Packs built by hand
+/*.mcpack

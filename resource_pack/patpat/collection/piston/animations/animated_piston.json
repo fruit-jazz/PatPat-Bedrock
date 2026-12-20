@@ -1,0 +1,24 @@
+{
+    "version": "1.0.0",
+    "animation": {
+        "texture": "textures/patpat/collection/piston/animated_piston_texture.png",
+        "duration": 300,
+        "sound": {
+            "id": "patpat.c.piston.patpat_piston_sound_id",
+            "min_pitch": 0.5,
+            "max_pitch": 1.5,
+            "volume": 0.8
+        },
+        "frame": {
+            "totalFrames": 5,
+            "scaleX": 1.4,
+            "scaleY": 1.4,
+            "offsetX": 0,
+            "offsetY": -0.2,
+            "offsetZ": 0
+        }
+    },
+    "entities": [
+        "all"
+    ]
+}

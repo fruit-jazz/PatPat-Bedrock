@@ -1,0 +1,25 @@
+{
+    "version": "1.0.0",
+    "priority": 0,
+    "animation": {
+        "texture": "textures/patpat/collection/toy_hammer/toyhammer.png",
+        "duration": 220,
+        "frame": {
+            "totalFrames": 8,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "offsetX": 0.3,
+            "offsetY": 0,
+            "offsetZ": 0
+        },
+        "sound": {
+            "id": "patpat.c.toy_hammer.toyhammer",
+            "min_pitch": 0.8,
+            "max_pitch": 1.2
+        }
+    },
+    "blacklist": false,
+    "entities": [
+        "all"
+    ]
+}

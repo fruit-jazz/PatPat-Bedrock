@@ -1,0 +1,22 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "PatPat",
+        "description": "Resources for the PatPat mod: the patting hand, sounds and the animation collection.",
+        "uuid": "05da86ad-2c0b-42ea-b1da-14b6e360e705",
+        "version": [1, 7, 0],
+        "min_engine_version": [1, 21, 0]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "1d1f3c3d-f1d8-475e-b12d-753d8e2b62b6",
+            "version": [1, 7, 0]
+        }
+    ],
+    "metadata": {
+        "authors": ["fruit-jazz", "LopyMine"],
+        "license": "LGPL-3.0",
+        "url": "https://github.com/fruit-jazz/PatPat-Bedrock"
+    }
+}

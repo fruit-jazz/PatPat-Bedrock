@@ -1,0 +1,24 @@
+{
+    "version": "1.0.0",
+    "animation": {
+        "texture": "textures/patpat/hand.png",
+        "duration": 380,
+        "sound": {
+            "id": "patpat.c.tickle.tickle_sounds",
+            "minPitch": 1.0,
+            "maxPitch": 1.0,
+            "volume": 1.0
+        },
+        "frame": {
+            "totalFrames": 5,
+            "scaleX": -0.25,
+            "scaleY": -0.25,
+            "offsetX": 0,
+            "offsetY": 0.25,
+            "offsetZ": -0.3
+        }
+    },
+    "entities": [
+        "minecraft:allay"
+    ]
+}

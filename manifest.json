@@ -1,0 +1,9 @@
+{
+    "name": "${modName}",
+    "entry": "${modFile}",
+    "version": "${modVersion}",
+    "type": "native",
+    "platform": "${modPlatform}",
+    "author": "fruit-jazz (Bedrock port), LopyMine (original PatPat)",
+    "description": "Pat any living mob! Bedrock (LeviLamina) port of the PatPat mod."
+}
