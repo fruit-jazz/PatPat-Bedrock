@@ -1,0 +1,10 @@
+{
+  "type": "preload-native",
+  "name": "PatPat",
+  "author": "fruit-jazz (Bedrock port), LopyMine (original PatPat)",
+  "description": "Pat any living mob!",
+  "version": "@PROJECT_VERSION@",
+  "minecraft_versions": ["1.26.7*"],
+  "entry": "libpatpat.so",
+  "icon": "icon.png"
+}

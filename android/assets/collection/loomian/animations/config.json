@@ -1,0 +1,26 @@
+{
+    "version": "1.0.7",
+    "priority": 1,
+    "animation": {
+        "texture": "textures/patpat/collection/loomian/ll_ecstatic_animation_texture.png",
+        "duration": 300,
+        "frame": {
+            "totalFrames": 5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "offsetX": 0,
+            "offsetY": 0,
+            "offsetZ": 0
+        },
+        "sound": {
+            "id": "patpat.c.loomian.squeak_id",
+            "min_pitch": 1,
+            "max_pitch": 1.2,
+            "volume": 1.5
+        }
+    },
+    "blacklist": false,
+    "entities": [
+        "all"
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "version": "1.0.0",
+    "animation": {
+        "texture": "textures/patpat/collection/explosion/animated_explosion.png",
+        "duration": 600,
+        "sound": {
+            "id": "patpat.c.explosion.patpat_explosion_sound_id",
+            "min_pitch": 0.5,
+            "max_pitch": 1.5,
+            "volume": 0.6
+        },
+        "frame": {
+            "totalFrames": 17,
+            "scaleX": 1.4,
+            "scaleY": 1.4,
+            "offsetX": 0,
+            "offsetY": 0,
+            "offsetZ": 0
+        }
+    },
+    "entities": [
+        "all"
+    ]
+}

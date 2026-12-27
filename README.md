@@ -12,6 +12,9 @@ the button to keep patting.
 
 **[Download the latest release](https://github.com/fruit-jazz/PatPat-Bedrock/releases/latest)**
 
+Playing on a phone? **[PatPat for Android](android/README.md)** is a version for LeviLauncher on Android, and players on
+phones and computers can see each other's pats.
+
 ## Features
 
 - **Pat any living mob**, and other players too.

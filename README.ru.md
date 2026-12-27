@@ -12,6 +12,9 @@
 
 **[Скачать последнюю версию](https://github.com/fruit-jazz/PatPat-Bedrock/releases/latest)**
 
+Играете с телефона? **[PatPat для Android](android/README.ru.md)** работает в LeviLauncher на Android, а игроки с
+телефонов и компьютеров могут видеть паты друг друга.
+
 ## Возможности
 
 - **Гладить любых живых мобов**, а заодно и других игроков.
